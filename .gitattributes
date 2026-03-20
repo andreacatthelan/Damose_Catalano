@@ -1,0 +1,9 @@
+*.psd filter=lfs diff=lfs merge=lfs -text
+*.txt filter=lfs diff=lfs merge=lfs -text
+src/main/resources/rome_static_gtfs/shapes.txt filter=lfs diff=lfs merge=lfs -text
+src/main/resources/rome_static_gtfs/stop_times.txt filter=lfs diff=lfs merge=lfs -text
+src/main/resources/rome_static_gtfs/stops.txt filter=lfs diff=lfs merge=lfs -text
+src/main/resources/rome_static_gtfs/trips.txt filter=lfs diff=lfs merge=lfs -text
+src/main/resources/rome_static_gtfs/agency.txt filter=lfs diff=lfs merge=lfs -text
+src/main/resources/rome_static_gtfs/calendar_dates.txt filter=lfs diff=lfs merge=lfs -text
+src/main/resources/rome_static_gtfs/routes.txt filter=lfs diff=lfs merge=lfs -text
